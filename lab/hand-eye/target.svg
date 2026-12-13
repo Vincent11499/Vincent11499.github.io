@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" fill="#101617">
+  <!-- Asymmetric 4 x 11 pattern, projected onto the illustrated plate.
+       Columns follow experiments/hand-eye.py:grid, with the long axis horizontal.
+       Face corners in wrist-camera.webp: (911,250) (1469,212) (1467,699) (913,635). -->
+  <defs>
+    <g id="column">
+      <circle r=".39"/>
+      <circle cy="2" r=".39"/>
+      <circle cy="4" r=".39"/>
+      <circle cy="6" r=".39"/>
+    </g>
+  </defs>
+  <use href="#column" transform="matrix(35.109 -0.855 0.179 41.726 966.212 340.3)"/>
+  <use href="#column" transform="matrix(36.307 -1.59 0.157 42.479 1001.742 296.98)"/>
+  <use href="#column" transform="matrix(37.519 -0.914 0.132 43.136 1038.789 338.531)"/>
+  <use href="#column" transform="matrix(38.845 -1.701 0.107 43.941 1076.839 293.692)"/>
+  <use href="#column" transform="matrix(40.186 -0.979 0.079 44.644 1116.435 336.639)"/>
+  <use href="#column" transform="matrix(41.658 -1.824 0.05 45.507 1157.279 290.17)"/>
+  <use href="#column" transform="matrix(43.148 -1.051 0.018 46.261 1199.701 334.611)"/>
+  <use href="#column" transform="matrix(44.788 -1.961 -0.017 47.188 1243.653 286.389)"/>
+  <use href="#column" transform="matrix(46.449 -1.132 -0.053 47.999 1289.22 332.43)"/>
+  <use href="#column" transform="matrix(48.285 -2.114 -0.093 48.999 1336.642 282.317)"/>
+  <use href="#column" transform="matrix(50.144 -1.222 -0.136 49.874 1385.724 330.078)"/>
+</svg>
