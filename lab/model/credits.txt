@@ -1,0 +1,6 @@
+Franka Emika Panda visual meshes from Google DeepMind MuJoCo Menagerie
+https://github.com/google-deepmind/mujoco_menagerie/tree/526cc497b73413ecd990200b926be9357c6e6b26/franka_emika_panda
+Apache License, Version 2.0 (see Apache-2.0.txt).
+Original visual meshes simplified, re-indexed, quantized and compressed for this web scene.
+This illustration uses modified materials and adds a wrist camera, mount, optical volume and calibration target.
+The visual model is independent of the real measurement sets and is not a control or dynamics model.
